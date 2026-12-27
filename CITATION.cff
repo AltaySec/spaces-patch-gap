@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these numbers or this tool, please cite it as below and name the snapshot date."
+type: dataset
+title: "Spaces Patch Gap: how many version alarms on public Gradio apps really apply"
+version: 1.0.0
+date-released: 2026-12-28
+license: [CC-BY-4.0, Apache-2.0]
+authors:
+  - family-names: Yurtsevenler
+    given-names: Fevzi Ege
+    affiliation: AltaySec
+contact:
+  - name: AltaySec
+    email: info@altaysec.com.tr
+url: "https://altaysec.com.tr/arastirmalar/spaces-yama-borcu"
+keywords: [gradio, hugging-face-spaces, ai-security, vulnerability-management, sca, false-positives, measurement]

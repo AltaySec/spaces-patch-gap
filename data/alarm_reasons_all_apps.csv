@@ -1,0 +1,7 @@
+reason,alarms,pct_of_alarms
+depends_on_app,2309713,53.64
+other_operating_system,819376,19.03
+code_absent,604637,14.04
+local_or_share_only,472590,10.98
+not_in_package,87691,2.04
+disabled_on_spaces,11654,0.27

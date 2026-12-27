@@ -1,0 +1,251 @@
+{
+ "snapshot": {
+  "hub_stats_revision": "6fb8ff20e2ebf3a96fc291f88c7e9b00de1d3c38",
+  "status_read": {
+   "start": "2026-12-27",
+   "end": "2026-12-28"
+  }
+ },
+ "population": {
+  "gradio_spaces": 628952,
+  "with_version": 608096,
+  "without_version": 20856,
+  "status_missing": 39
+ },
+ "layer1_version_only": {
+  "apps": 572409,
+  "pct": 94.13
+ },
+ "layer2_up": {
+  "apps": 266809,
+  "pct": 43.88,
+  "all_up": 291021,
+  "flagged_share_of_up": 91.68
+ },
+ "sample": {
+  "size": 6000,
+  "app_file_read": 6000,
+  "uses_gradio": 5786,
+  "with_login": 19
+ },
+ "layer3_applies": {
+  "sample": 397,
+  "of": 6000,
+  "share_pct": 6.62,
+  "share_low": 6.02,
+  "share_high": 7.27,
+  "apps": 17654,
+  "apps_low": 16049,
+  "apps_high": 19407,
+  "of_all_pct": 2.9,
+  "of_all_low": 2.64,
+  "of_all_high": 3.19
+ },
+ "layer3_applies_or_unclear": {
+  "sample": 1013,
+  "of": 6000,
+  "share_pct": 16.88,
+  "share_low": 15.96,
+  "share_high": 17.85,
+  "apps": 45046,
+  "apps_low": 42574,
+  "apps_high": 47632,
+  "of_all_pct": 7.41,
+  "of_all_low": 7.0,
+  "of_all_high": 7.83
+ },
+ "unclear": {
+  "sample": 616,
+  "of": 6000,
+  "share_pct": 10.27,
+  "share_low": 9.52,
+  "share_high": 11.06,
+  "apps": 27392,
+  "apps_low": 25411,
+  "apps_high": 29510,
+  "of_all_pct": 4.5,
+  "of_all_low": 4.18,
+  "of_all_high": 4.85
+ },
+ "does_not_apply": {
+  "sample": 4987,
+  "of": 6000,
+  "share_pct": 83.12,
+  "share_low": 82.15,
+  "share_high": 84.04,
+  "apps": 221763,
+  "apps_low": 219177,
+  "apps_high": 224235,
+  "of_all_pct": 36.47,
+  "of_all_low": 36.04,
+  "of_all_high": 36.87
+ },
+ "running_only": {
+  "flagged_apps": 20983,
+  "sample": 486,
+  "applies": {
+   "pct": 9.67,
+   "low": 7.35,
+   "high": 12.62
+  },
+  "applies_of_all": {
+   "apps": 2090,
+   "apps_low": 1573,
+   "apps_high": 2775,
+   "of_all_pct": 0.34,
+   "of_all_low": 0.26,
+   "of_all_high": 0.46
+  }
+ },
+ "file_read_applies": {
+  "sample": 178,
+  "of": 6000,
+  "share_pct": 2.97,
+  "share_low": 2.57,
+  "share_high": 3.43,
+  "apps": 7915,
+  "apps_low": 6848,
+  "apps_high": 9143,
+  "of_all_pct": 1.3,
+  "of_all_low": 1.13,
+  "of_all_high": 1.5
+ },
+ "with_moderate_file_read_advisory": {
+  "sample": 397,
+  "of": 6000,
+  "share_pct": 6.62,
+  "share_low": 6.02,
+  "share_high": 7.27,
+  "apps": 17654,
+  "apps_low": 16049,
+  "apps_high": 19407,
+  "of_all_pct": 2.9,
+  "of_all_low": 2.64,
+  "of_all_high": 3.19
+ },
+ "ratio_version_only_to_applies": 32.4,
+ "ratio_range": [
+  12.7,
+  35.7
+ ],
+ "alarms": {
+  "all": 4305661,
+  "never_true_on_spaces": 1995948,
+  "never_true_pct": 46.36
+ },
+ "alarms_on_up_apps_sample": {
+  "alarms": 30278,
+  "applies": 2.07,
+  "unclear": 5.28,
+  "does_not_apply": 92.65
+ },
+ "advisories": {
+  "total": 25,
+  "can_never_apply_on_spaces": 8
+ },
+ "cross_check_weighted_by_release": {
+  "of_all_pct": 2.85
+ },
+ "versions": {
+  "distinct": 449,
+  "top3_share_pct": 13.68
+ },
+ "created_in_december_2026": {
+  "apps": 9506,
+  "flagged": 3848,
+  "flagged_pct": 40.48,
+  "flagged_and_up": 2443
+ },
+ "arxiv_2606_30373_cves": {
+  "CVE-2023-6572": {
+   "in_table": true,
+   "flagged": 87691,
+   "applies_in_sample": 0
+  },
+  "CVE-2024-1540": {
+   "in_table": false,
+   "flagged": null,
+   "applies_in_sample": null
+  },
+  "CVE-2024-1728": {
+   "in_table": true,
+   "flagged": 93899,
+   "applies_in_sample": 84
+  },
+  "CVE-2024-39236": {
+   "in_table": false,
+   "flagged": null,
+   "applies_in_sample": null
+  },
+  "CVE-2024-47867": {
+   "in_table": true,
+   "flagged": 162673,
+   "applies_in_sample": 0
+  }
+ },
+ "effects": {
+  "file read": {
+   "sample": 178,
+   "of": 6000,
+   "share_pct": 2.97,
+   "share_low": 2.57,
+   "share_high": 3.43,
+   "apps": 7915,
+   "apps_low": 6848,
+   "apps_high": 9143,
+   "of_all_pct": 1.3,
+   "of_all_low": 1.13,
+   "of_all_high": 1.5
+  },
+  "outgoing request": {
+   "sample": 343,
+   "of": 6000,
+   "share_pct": 5.72,
+   "share_low": 5.16,
+   "share_high": 6.33,
+   "apps": 15253,
+   "apps_low": 13760,
+   "apps_high": 16897,
+   "of_all_pct": 2.51,
+   "of_all_low": 2.26,
+   "of_all_high": 2.78
+  },
+  "denial of service": {
+   "sample": 54,
+   "of": 6000,
+   "share_pct": 0.9,
+   "share_low": 0.69,
+   "share_high": 1.17,
+   "apps": 2401,
+   "apps_low": 1842,
+   "apps_high": 3128,
+   "of_all_pct": 0.39,
+   "of_all_low": 0.3,
+   "of_all_high": 0.51
+  }
+ },
+ "applies_profile": {
+  "sample": 397,
+  "asleep": {
+   "pct": 88.16,
+   "low": 84.61,
+   "high": 90.98
+  },
+  "unchanged_1_year": {
+   "pct": 90.93,
+   "low": 87.7,
+   "high": 93.38
+  },
+  "unchanged_2_years": {
+   "pct": 81.61,
+   "low": 77.5,
+   "high": 85.11
+  },
+  "median_days_since_last_change": 1085,
+  "whole_sample": {
+   "unchanged_2_years_pct": 9.17,
+   "median_days_since_last_change": 428
+  },
+  "distinct_app_files": 306
+ }
+}

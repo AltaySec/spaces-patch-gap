@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spaces-patch-gap"
+version = "1.0.0"
+description = "Tells you which Gradio advisories really apply to your own app. Works offline."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "Fevzi Ege Yurtsevenler", email = "info@altaysec.com.tr" }]
+dependencies = ["packaging>=24"]
+
+[project.scripts]
+spaces-patch-gap = "spaces_patch_gap.cli:main"
+
+[project.urls]
+Homepage = "https://altaysec.com.tr/arastirmalar/spaces-yama-borcu"
+
+[tool.setuptools]
+packages = ["spaces_patch_gap"]
+
+[tool.setuptools.package-data]
+spaces_patch_gap = ["rules.json"]

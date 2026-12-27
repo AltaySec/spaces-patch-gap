@@ -1,0 +1,6 @@
+likes,apps,flagged_apps,flagged_pct,flagged_and_up,flagged_and_up_pct,sampled,applies_pct_of_group,applies_low,applies_high,unclear_pct_of_group,applies_or_unclear_high
+0,546722,515168,94.23,241695,44.21,5441,2.71,2.45,3.01,4.44,7.59
+1-9,54511,50776,93.15,22246,40.81,485,4.29,3.3,5.53,5.13,11.04
+10-99,5410,5097,94.21,2171,40.13,56,,,,,
+100-999,1339,1264,94.4,623,46.53,15,,,,,
+1000+,114,104,91.23,74,64.91,<10,,,,,

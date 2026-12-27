@@ -1,0 +1,13 @@
+Spaces Patch Gap
+Copyright 2026 Fevzi Ege Yurtsevenler, AltaySec
+
+The code in this repository is licensed under the Apache License 2.0 (LICENSE).
+The files in data/ and figures/ are licensed under CC BY 4.0 (LICENSE-DATA).
+
+Third-party data used to compute the tables:
+- hub-stats by cfahlgren1 on Hugging Face, Apache License 2.0
+- GitHub Advisory Database and OSV.dev, CC BY 4.0
+  Advisory identifiers, severities and affected ranges come from there.
+  The conditions and code ranges in rules.json were added by the author.
+
+No source code of Gradio or of any Space is included.
